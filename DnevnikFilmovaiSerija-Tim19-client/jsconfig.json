@@ -1,0 +1,13 @@
+{
+  "extends": "./.quasar/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "src/*": ["src/*"],
+      "src": ["src"],
+      "boot/*": ["src/boot/*"],
+      "boot": ["src/boot"]
+    },
+    "ignoreDeprecations": "6.0"
+  }
+}
